@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея автомобилей</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="jquery-3.4.1.min.js" defer></script>
+    <script src="my.js" defer></script>
+</head>
+<body>
+    <main>
+        <h1>Галерея автомобилей</h1>
+        <div class="gallery">
+            <button id="prev" type="button" aria-label="Предыдущая страница">&#10094;</button>
+            <div class="viewport">
+                <div class="track">
+                <img src="images/car1.svg" alt="Автомобиль 1" width="600" height="400">
+                <img src="images/car2.svg" alt="Автомобиль 2" width="600" height="400">
+                <img src="images/car3.svg" alt="Автомобиль 3" width="600" height="400">
+                <img src="images/car4.svg" alt="Автомобиль 4" width="600" height="400">
+                <img src="images/car5.svg" alt="Автомобиль 5" width="600" height="400">
+                <img src="images/car6.svg" alt="Автомобиль 6" width="600" height="400">
+                <img src="images/car7.svg" alt="Автомобиль 7" width="600" height="400">
+                <img src="images/car8.svg" alt="Автомобиль 8" width="600" height="400">
+                </div>
+            </div>
+            <button id="next" type="button" aria-label="Следующая страница">&#10095;</button>
+        </div>
+        <p id="pager" aria-live="polite"></p>
+    </main>
+</body>
+</html>
